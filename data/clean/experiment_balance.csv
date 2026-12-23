@@ -1,0 +1,7 @@
+check,free_delivery,control,p_value
+SRM (user split),21098.0,20902.0,0.3389
+City distribution (chi2),2.4062,,0.4925
+Signup days since 2025-06-30,201.3828,198.4312,0.0088
+Pre-launch orders / user,3.4076,3.4141,0.8257
+Pre-launch GMV / user (Rs),1961.7794,1972.9106,0.5337
+Pre-launch CM / user (Rs),331.3982,333.5692,0.4845

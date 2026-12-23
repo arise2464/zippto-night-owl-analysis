@@ -1,0 +1,4 @@
+scenario,night_cm_per_order,day_cm_per_order
+"Baseline (cost_sheet.json, excl. refunds)",-21.52,97.17
+Deduct 22% margin on refunded GMV,-24.36,94.88
+Deduct 100% of refunded GMV as loss,-34.44,86.76

@@ -1,0 +1,3 @@
+period,orders,gross_margin_goods,delivery_fee,net_revenue,rider_cost,packaging_cost,night_store_cost,cm_per_order,total_cm
+Night,29343,102.13,11.58,113.71,-58.0,-7.0,-70.23,-21.52,-631513.43
+Day,144383,123.99,15.0,138.99,-34.81,-7.0,-0.0,97.17,14030313.76

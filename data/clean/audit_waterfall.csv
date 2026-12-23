@@ -1,0 +1,6 @@
+step,rows_removed,rows_remaining,note
+1. Raw orders.csv,0,340249,"102,224 legacy_pos UTC rows; 13 raw city spellings"
+2. Deduplicate after city + IST fix,-3702,336547,"1,133 exact + 2,569 cross-system/spelling"
+3. Remove QA test orders (is_test=True),-900,335647,917 raw test rows (17 were duplicates)
+4. Split off CANCELLED orders,-8661,326986,Saved to cancelled.parquet
+5. Join REFUNDED (-R) onto parent order,-10005,316981,"10,005/10,005 matched; +6h timestamp offset avoided"
